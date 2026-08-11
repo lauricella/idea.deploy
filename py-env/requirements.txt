@@ -1,7 +1,7 @@
 appdirs
 pytools
 scipy
-numpy
+#numpy
 sympy
 matplotlib
 pybind11==2.9.2
